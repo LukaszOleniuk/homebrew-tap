@@ -1,20 +1,19 @@
 cask "crabpad" do
-  version "1.0.8"
-  sha256 "55b4d9821a99b01d15e6a06ceebd3cb43092df90914d607efc1eb4373c62a8c2"
+  version "2.0.0"
+  sha256 "5c606662a399b8f35eb8a24e99e075b0015018e8a1ad7cd74ce7909458d7b5a5"
 
   url "https://crabpad.app/download/v#{version}/CrabPad_#{version}_universal.dmg"
   name "CrabPad"
-  desc "Fast, premium Markdown editor — local-first, keyboard-driven, distraction-free"
+  desc "Fast, native Rust + GPUI Markdown editor — local-first, keyboard-driven, distraction-free"
   homepage "https://crabpad.app"
 
   auto_updates true
-  depends_on macos: ">= :catalina"
+  depends_on macos: ">= :monterey"
 
   app "CrabPad.app"
 
   zap trash: [
     "~/Library/Application Support/app.crabpad",
     "~/Library/Caches/app.crabpad",
-    "~/Library/WebKit/app.crabpad",
   ]
 end
