@@ -1,6 +1,6 @@
 cask "crabpad" do
-  version "2.0.0"
-  sha256 "5c606662a399b8f35eb8a24e99e075b0015018e8a1ad7cd74ce7909458d7b5a5"
+  version "2.1.0"
+  sha256 "cbbafd3be8ff683c38756f6465bc0606e3500ec2d822bb0db4a909ec5e2c9bdd"
 
   url "https://crabpad.app/download/v#{version}/CrabPad_#{version}_universal.dmg"
   name "CrabPad"
